@@ -1,0 +1,92 @@
+/* Custom styles for QuiCompriamoAuto */
+:root {
+    --primary: #2C5282;
+    --secondary: #4299E1;
+    --accent: #F6AD55;
+    --light: #EDF2F7;
+    --dark: #2D3748;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: var(--dark);
+}
+
+.hero {
+    background: linear-gradient(135deg, rgba(44, 82, 130, 0.95), rgba(66, 153, 225, 0.85));
+    padding: 6rem 0;
+    color: white;
+}
+
+.valuation-form {
+    background: white;
+    border-radius: 1rem;
+    padding: 2rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-primary:hover {
+    background-color: var(--secondary);
+    border-color: var(--secondary);
+}
+
+.feature-card {
+    padding: 2rem;
+    border-radius: 1rem;
+    background: var(--light);
+    transition: transform 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-icon {
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+.testimonial {
+    background: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.navbar {
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    color: var(--primary) !important;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: var(--dark) !important;
+}
+
+.nav-link:hover {
+    color: var(--primary) !important;
+}
+
+footer {
+    background-color: var(--dark);
+    color: white;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--accent);
+}
